@@ -23,7 +23,7 @@ Whether I'm designing a zero-label graph anomaly engine in TypeScript, crafting 
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>2nd Runner-Up</b><br/><sub>Attack on Token Hackathon</sub></td>
+    <td align="center" width="25%"><b>1nd Runner-Up</b><br/><sub>Attack on Token Hackathon</sub></td>
     <td align="center" width="25%"><b>VIT Pune</b><br/><sub>Computer Engineering</sub></td>
     <td align="center" width="25%"><b>Software × Hardware</b><br/><sub>AI Systems, Web &amp; ESP32</sub></td>
     <td align="center" width="25%"><b>FraudGraph</b><br/><sub><a href="https://fraudgraph-8e5o.onrender.com/">Live Flagship App</a></sub></td>
