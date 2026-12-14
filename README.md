@@ -1,13 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050608,45:10131A,100:FF4D2E&text=Bhavesh%20Sukhadeo&fontColor=EFE9D9&fontSize=60&fontAlignY=35&desc=Computer%20Engineering%20%40%20VIT%20Pune%20%C2%B7%20Systems%2C%20AI%20%26%20Embedded%20Hardware&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Bhavesh Sukhadeo" />
 
 <p align="center">
-  <a href="https://fraudgraph-8e5o.onrender.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=4FF0C2&center=true&vCenter=true&width=680&lines=Bridging+intuitive+software%2C+ML+systems+%26+physical+hardware.;Building+FraudGraph+%E2%80%94+label-free+money-mule+ring+detection.;2nd+Runner-Up+at+Attack+on+Token+Hackathon.;Prototyping+ESP32+%26+Embedded+C+devices+like+DropSafe." alt="Typing intro" />
+  <a href="https://github.com/Bhavesh13s">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=4FF0C2&center=true&vCenter=true&width=680&lines=Bridging+intuitive+software%2C+ML+systems+%26+physical+hardware.;1st+Runner-Up+at+Attack+on+Token+Hackathon.;Full-stack+web+apps%2C+cyber+forensics+%26+ESP32+prototypes.;Great+software+is+defined+by+the+user+experience." alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://fraudgraph-8e5o.onrender.com/"><img src="https://img.shields.io/badge/Live%20Flagship-FraudGraph-FF4D2E?style=for-the-badge&logo=render&logoColor=white" alt="FraudGraph Live" /></a>
   <a href="https://www.linkedin.com/in/bhavesh-sukhadeo-02a78b388/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:bhaveshsukhadeo13@gmail.com"><img src="https://img.shields.io/badge/Email-4FF0C2?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
   <a href="https://github.com/Bhavesh13s"><img src="https://img.shields.io/badge/GitHub-10131A?style=for-the-badge&logo=github&logoColor=EFE9D9" alt="GitHub" /></a>
@@ -15,18 +14,18 @@
 
 ## About
 
-I'm a **Computer Engineering student at VIT Pune** building systems that bridge **forensic AI, full-stack web engineering, and physical embedded hardware**.
+I'm a **Computer Engineering student at VIT Pune** building systems that bridge **intuitive software, machine learning, and physical hardware**.
 
-Whether I'm designing a zero-label graph anomaly engine in TypeScript, crafting a dark-mode Canvas2D forensic interface, or wiring up an ESP32 medical prototype, I focus on turning complex math and raw signals into products people immediately understand and trust.
+Whether I'm designing a full-stack web interface, integrating ML models, or wiring up an ESP32 prototype, I enjoy turning complex problems into reliable, usable products.
 
 > *"Great software isn't just about clean code—it's about the user experience."*
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>1nd Runner-Up</b><br/><sub>Attack on Token Hackathon</sub></td>
+    <td align="center" width="25%"><b>1st Runner-Up</b><br/><sub>Attack on Token Hackathon</sub></td>
     <td align="center" width="25%"><b>VIT Pune</b><br/><sub>Computer Engineering</sub></td>
     <td align="center" width="25%"><b>Software × Hardware</b><br/><sub>AI Systems, Web &amp; ESP32</sub></td>
-    <td align="center" width="25%"><b>FraudGraph</b><br/><sub><a href="https://fraudgraph-8e5o.onrender.com/">Live Flagship App</a></sub></td>
+    <td align="center" width="25%"><b>25+</b><br/><sub>Public repositories</sub></td>
   </tr>
 </table>
 
@@ -86,7 +85,7 @@ Whether I'm designing a zero-label graph anomaly engine in TypeScript, crafting 
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Bhavesh13s/FraudGraph-MainEngine">FraudGraph — Signal Room</a></h3>
-      Label-free, explainable, self-red-teaming money-mule ring detection engine for UPI streams &amp; external CSV ledgers (IBM AML, PaySim, Ethereum Phishing). Features Flow Lens graphs, counterfactual sliders, zero-PII HMAC cross-bank relay, and SHA-256 tamper-evident audits.
+      Label-free, explainable, self-red-teaming money-mule ring detection engine for UPI streams &amp; external CSV ledgers (IBM AML, PaySim, Ethereum Phishing) with Flow Lens graphs, counterfactuals, and SHA-256 audits.
       <br/>
       <a href="https://fraudgraph-8e5o.onrender.com/"><b>Live demo</b></a> · <a href="https://github.com/Bhavesh13s/FraudGraph-MainEngine"><b>Source code</b></a>
       <br/><br/>
@@ -131,7 +130,6 @@ Whether I'm designing a zero-label graph anomaly engine in TypeScript, crafting 
 
 | Project | Summary | Link |
 |---|---|---|
-| **FraudGraph-MainEngine** | Label-free UPI &amp; CSV mule-ring detection engine (Next.js 16, Drizzle, PGlite) | [Live](https://fraudgraph-8e5o.onrender.com/) · [Repo](https://github.com/Bhavesh13s/FraudGraph-MainEngine) |
 | **SPOOR** | Evidence-backed cyber attack timeline &amp; log reconstruction | [Repo](https://github.com/Bhavesh13s/Spoor) |
 | **CHRONOS** | C++20 limit-order-book matching engine with adaptive price index &amp; live dashboard | [Live](https://chronos-kxec.onrender.com) · [Repo](https://github.com/Bhavesh13s/chronos) |
 | **DropSafe-Demo** | Smart infusion monitor hardware-web prototype | [Repo](https://github.com/Bhavesh13s/DropSafe-Demo) |
@@ -145,24 +143,16 @@ Whether I'm designing a zero-label graph anomaly engine in TypeScript, crafting 
 
 <table>
   <tr>
-    <td align="center" width="50%"><b>2nd Runner-Up</b><br/>Attack on Token Hackathon<br/><sub>Competitive build with team What the Hack!</sub></td>
-    <td align="center" width="50%"><b>Live Production Systems</b><br/>FraudGraph &amp; Hardware Prototypes<br/><sub>Deployed full-stack &amp; embedded builds</sub></td>
+    <td align="center" width="50%"><b>1st Runner-Up</b><br/>Attack on Token Hackathon<br/><sub>Competitive build with team What the Hack!</sub></td>
+    <td align="center" width="50%"><b>Software × Hardware</b><br/>Full-Stack, AI &amp; Embedded Builds<br/><sub>From live web apps to ESP32 prototypes</sub></td>
   </tr>
 </table>
 
-## How I build
-
-```mermaid
-flowchart LR
-  A["Physical Signals & Logs<br/>(ESP32 Sensors · Payment Streams · Security Logs)"] --> B["Detection & Core Logic<br/>(C++ · Python · TypeScript · Graph &amp; ML)"]
-  B --> C["Explainable Interfaces<br/>(Next.js · Canvas2D · Real-Time SSE · Hardware UI)"]
-```
-
 ## Currently
 
-- **Flagship:** Scaling and evaluating **[FraudGraph — Signal Room](https://fraudgraph-8e5o.onrender.com/)** on external AML, PaySim, and real-world payment graph schemas
-- **Competing:** Rapid prototyping with **What the Hack!** across AI forensics, fintech, and hardware-software hybrids
-- **Exploring:** Graph anomaly detection, explainable ML interfaces, and low-latency systems engineering
+- **Building** real-time anomaly detection systems, forensic investigation tools, and interactive full-stack interfaces
+- **Competing** with **What the Hack!** across AI, security, fintech, and hardware-software hackathons
+- **Exploring** graph analytics, explainable ML, and low-latency systems engineering
 
 ## GitHub activity
 
